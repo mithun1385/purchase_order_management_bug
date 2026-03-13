@@ -1,0 +1,1 @@
+using purchaseHandler as service from '../../srv/cat-service';

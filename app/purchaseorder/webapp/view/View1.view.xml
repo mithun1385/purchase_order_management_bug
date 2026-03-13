@@ -1,0 +1,333 @@
+<mvc:View
+    controllerName="purchaseorder.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:f="sap.f"
+    xmlns:fb="sap.ui.comp.filterbar"
+>
+    <Page
+        id="page"
+        title="{i18n>title}"
+    >
+        <IconTabHeader 
+            id="tabBar"
+            mode="Inline"
+            select="TabonHeader"
+        >
+            <items>
+                <IconTabFilter
+                    id="vendorsTab"
+                    key="vendors"
+                    text="Vendors"
+                   
+                />
+                <IconTabFilter
+                    id="PurchaseorderTab"
+                    key="purchaseOrder"
+                    text="Purchaseorder"
+                    count=""
+                />
+                <IconTabFilter
+                    id="_IDGenIconTabFilter2"
+                    key="purchaseOrderItem"
+                    text="PendingApproval"
+                    count=""
+                />
+                <IconTabFilter
+                    id="_IDGenIconTabFilter3"
+                    key="Approval"
+                    text="Approved"
+                />
+                <IconTabFilter
+                    id="_IDGenIconTabFilter4"
+                    key="Rejected"
+                    text="Rejected"
+                />
+            </items>
+        </IconTabHeader>
+        <!-- panel 1 -->
+
+        <Panel
+            id="_IDGenPanel"
+            width="auto"
+            class="sapUiResponsiveMargin"
+            accessibleRole="Region"
+            visible="true"
+        >
+            <Table
+                id="_IDGenTable"
+                items="{/vendors}"
+            >
+                <columns>
+                    <Column id="_IDGenColumn1">
+                        <Text
+                            id="_IDGenText"
+                            text="name"
+                        />
+                    </Column>
+                    <Column id="_IDGenColumn2">
+                        <Text
+                            id="_IDGenText1"
+                            text="email"
+                        />
+                    </Column>
+                    <Column id="_IDGenColumn3">
+                        <Text
+                            id="_IDGenText2"
+                            text="phone"
+                        />
+                    </Column>
+                    <Column id="_IDGenColumn4">
+                        <Text
+                            id="_IDGenText3"
+                            text="address"
+                        />
+                    </Column>
+                </columns>
+
+                <items>
+                    <ColumnListItem id="_IDGenColumnListItems1">
+                        <cells>
+                            <Text
+                                id="_IDGenText5"
+                                text="{name}"
+                            />
+                            <Text
+                                id="_IDGenText6"
+                                text="{email}"
+                            />
+                            <Text
+                                id="_IDGenText7"
+                                text="{phone}"
+                            />
+                            <Text
+                                id="_IDGenText8"
+                                text="{address}"
+                            />
+                        </cells>
+                    </ColumnListItem>
+                </items>
+                
+            </Table>
+        </Panel>
+
+        <!-- panel 2 -->
+
+        <Panel
+            id="_IDGenPanel2"
+            width="auto"
+            class="sapUiResponsiveMargin"
+            accessibleRole="Region"
+            visible="false"
+        >
+            <Table
+                id="_IDGenTable2"
+                items="{/purchaseOrders}"
+                visible="true"
+            >
+                <columns>
+                    <Column id="_IDGenColumn">
+                        <Text
+                            id="_IDGenText4"
+                            text="orderNumber"
+                        />
+                    </Column>
+                    <Column id="_IDGenColumn5">
+                        <Text
+                            id="_IDGenText9"
+                            text="vendor"
+                        />
+                    </Column>
+                    <Column id="_IDGenColumn6">
+                        <Text
+                            id="_IDGenText10"
+                            text="orderDate"
+                        />
+                    </Column>
+                    <Column id="_IDGenColumn7">
+                        <Text
+                            id="_IDGenText11"
+                            text="totalAmount"
+                        />
+                    </Column>
+                    <Column id="_IDGenColumn8">
+                        <Text
+                            id="_IDGenText16"
+                            text="status"
+                        />
+                    </Column>
+                    <Column id="_IDGenColumn10">
+                        <Text
+                            id="_IDGenText17"
+                            text="createdBy"
+                        />
+                    </Column>
+                    <Column id="_IDGenColumn11">
+                        <Text
+                            id="_IDGenText18"
+                            text="createdAt"
+                        />
+                    </Column>
+             
+                    <Column id="_IDGenColumn13">
+                        <Text
+                            id="_IDGenText20"
+                            text="Approval"
+                        />
+                    </Column>
+                </columns>
+
+                <items>
+                    <ColumnListItem id="_IDGenColumnListItem">
+                        <cells>
+                            <Text
+                                id="_IDGenText12"
+                                text="{orderNumber}"
+                            />
+                            <Text
+                                id="_IDGenText13"
+                                text="{vendor_ID}"
+                            />
+                            <Text
+                                id="_IDGenText14"
+                                text="{orderDate}"
+                            />
+                            <Text
+                                id="_IDGenText21"
+                                text="{totalAmount}"
+                            />
+                            <Text
+                                id="_IDGenText22"
+                                text="{status}"
+                            />
+                            <Text
+                                id="_IDGenText23"
+                                text="{createdBy}"
+                            />
+                            <Text
+                                id="_IDGenText24"
+                                text="{createdAt}"
+                            />
+                  
+                            <Text
+                                id="_IDGenText26"
+                                text="{Approval_ID}"
+                            />
+                        </cells>
+                    </ColumnListItem>
+                </items>
+            </Table>
+        </Panel>
+        <!-- panel 3 -->
+        <Panel
+    id="_IDGenApprovalPanel"
+    width="auto"
+    class="sapUiResponsiveMargin"
+    accessibleRole="Region"
+    visible="true">
+
+    <Table
+        id="_IDGenApprovalTable"
+        items="{/Approval}">
+
+        <columns>
+            <Column id="_IDGenColumn9">
+                <Text id="_IDGenText15" text="ID"/>
+            </Column>
+
+            <Column id="_IDGenColumn12">
+                <Text id="_IDGenText19" text="Purchase Order"/>
+            </Column>
+
+            <Column id="_IDGenColumn14">
+                <Text id="_IDGenText25" text="Approver Name"/>
+            </Column>
+
+            <Column id="_IDGenColumn15">
+                <Text id="_IDGenText27" text="Approve Date"/>
+            </Column>
+
+            <Column id="_IDGenColumn16">
+                <Text id="_IDGenText28" text="Status"/>
+            </Column>
+
+            <Column id="_IDGenColumn17">
+                <Text id="_IDGenText29" text="Comments"/>
+            </Column>
+        </columns>
+
+        <items>
+            <ColumnListItem id="_IDGenColumnListItem2">
+                <cells>
+                    <Text id="_IDGenText30" text="{ID}"/>
+                    <Text id="_IDGenText31" text="{purchaseOrder_ID}"/>
+                    <Text id="_IDGenText32" text="{approveName}"/>
+                    <Text id="_IDGenText33" text="{approveDate}"/>
+                    <Text id="_IDGenText34" text="{status}"/>
+                    <Text id="_IDGenText35" text="{comments}"/>
+                </cells>
+            </ColumnListItem>
+        </items>
+
+    </Table>
+</Panel>
+<!-- panel 4 -->
+<Panel
+    id="_IDGenPurchasePanel"
+    width="auto"
+    class="sapUiResponsiveMargin"
+    accessibleRole="Region"
+    visible="true">
+
+    <Table
+        id="_IDGenPurchaseTable"
+        items="{/purchaseOrderItem}">
+
+        <columns>
+
+            <Column id="_IDGenColumn18">
+                <Text id="_IDGenText36" text="Order Number"/>
+            </Column>
+
+            <Column id="_IDGenColumn19">
+                <Text id="_IDGenText37" text="Vendor ID"/>
+            </Column>
+
+            <Column id="_IDGenColumn20">
+                <Text id="_IDGenText38" text="Order Date"/>
+            </Column>
+
+            <Column id="_IDGenColumn21">
+                <Text id="_IDGenText39" text="Total Amount"/>
+            </Column>
+
+            <Column id="_IDGenColumn22">
+                <Text id="_IDGenText40" text="Status"/>
+            </Column>
+
+            <Column id="_IDGenColumn23">
+                <Text id="_IDGenText41" text="Created By"/>
+            </Column>
+
+        </columns>
+
+        <items>
+            <ColumnListItem id="_IDGenColumnListItem3">
+                <cells>
+
+                    <Text id="_IDGenText42" text="{orderNumber}"/>
+                    <Text id="_IDGenText43" text="{vendor_ID}"/>
+                    <Text id="_IDGenText44" text="{orderDate}"/>
+                    <Text id="_IDGenText45" text="{totalAmount}"/>
+                    <Text id="_IDGenText46" text="{status}"/>
+                    <Text id="_IDGenText47" text="{createdBy}"/>
+
+                </cells>
+            </ColumnListItem>
+        </items>
+
+    </Table>
+
+</Panel>
+    </Page>
+</mvc:View>

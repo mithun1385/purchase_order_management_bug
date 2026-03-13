@@ -1,0 +1,6 @@
+ID,purchaseOrder_ID,productName,quantity,price,total
+1,PO1001,Laptop,2,50000,100000
+2,PO1001,Mouse,5,500,2500
+3,PO1002,Keyboard,3,1500,4500
+4,PO1003,Monitor,2,12000,24000
+5,PO1004,Printer,1,15000,15000

@@ -1,0 +1,6 @@
+ID,purchaseOrder_ID,approveName,approveDate,status,comments
+1,PO1001,Rajesh Kumar,2026-03-10,Approved,Order verified and approved
+2,PO1002,Anita Sharma,2026-03-10,Pending,Waiting for manager approval
+3,PO1003,Vikram Singh,2026-03-11,Rejected,Budget limit exceeded
+4,PO1004,Meena Patel,2026-03-11,Approved,All documents verified
+5,PO1005,Suresh Reddy,2026-03-12,Pending,Under review
